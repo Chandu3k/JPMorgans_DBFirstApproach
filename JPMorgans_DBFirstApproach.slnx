@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/API/">
+    <Project Path="JPMorgan_API/JPMorgan_API.csproj" Id="64fe2888-27c6-4e07-a716-b2f8de12503a" />
+  </Folder>
+  <Folder Name="/Library/">
+    <Project Path="JPMorgan_BussinessEntity/JPMorgan_BussinessEntity.csproj" Id="75f43d2c-e069-4ddc-b05f-3c3b22002c1f" />
+    <Project Path="JPMorgan_DBConnectivity/JPMorgan_DBConnectivity.csproj" Id="690665e4-5b51-4877-9522-82fddce1b0c7" />
+    <Project Path="JPMorgan_Repository/JPMorgan_Repository.csproj" Id="cf73ad3e-4818-4cd2-bf0d-2e40a1d51cbd" />
+    <Project Path="JPMorgan_Service/JPMorgan_Service.csproj" Id="d5c923c2-a6b8-41e7-ad6f-5690b232b085" />
+  </Folder>
+  <Folder Name="/Testing/" />
+</Solution>
